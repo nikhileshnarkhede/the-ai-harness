@@ -1,0 +1,12 @@
+# --- Act 1: the plain-Python harness ---
+# Exactly one dependency. Delete the
+# Act 2 block below and Act 1 still runs.
+anthropic>=0.40
+
+# --- Act 2: the LangGraph edition ---
+# Imported ONLY inside langgraph_version/.
+# Pinned exactly — LangGraph's API moves
+# fast. Versions verified against live
+# docs at build time (2026-07).
+langgraph==1.2.7
+langchain-anthropic==1.4.8

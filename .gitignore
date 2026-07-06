@@ -1,0 +1,14 @@
+# Secrets — never commit an API key.
+.env
+*.env
+
+# Harness output — regenerated per run.
+traces/*.jsonl
+memory.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env/

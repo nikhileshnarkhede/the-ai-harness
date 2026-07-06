@@ -1,0 +1,26 @@
+{
+  "1042": {
+    "order_id": "1042",
+    "customer": "Dana Ellis",
+    "status": "shipped",
+    "amount": 89.90,
+    "date": "2026-06-18",
+    "item": "Ceramic pour-over kit"
+  },
+  "1043": {
+    "order_id": "1043",
+    "customer": "Rui Alves",
+    "status": "delivered",
+    "amount": 24.00,
+    "date": "2026-06-20",
+    "item": "Bag of house blend"
+  },
+  "1044": {
+    "order_id": "1044",
+    "customer": "Priya Nair",
+    "status": "processing",
+    "amount": 142.50,
+    "date": "2026-06-29",
+    "item": "Burr grinder"
+  }
+}

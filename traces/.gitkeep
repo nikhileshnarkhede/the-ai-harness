@@ -1,0 +1,3 @@
+# Keeps the traces/ folder in git.
+# Actual run logs (*.jsonl) are
+# gitignored.
